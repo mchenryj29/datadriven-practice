@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/deep_cloud_2352), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Lowest Latency per Service](./practice/sql/lowest-latency-per-service) | SQL | Medium | 2026-12-01 |
+| [Lowest Latency per Service](./practice/sql/lowest-latency-per-service) | SQL | Easy | 2026-12-01 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-16 |
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-11-06 |
 | [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-10-31 |
