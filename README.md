@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/deep_cloud_2352), committe
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-16 |
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-11-06 |
 | [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-10-31 |
-| [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-10-25 |
+| [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-10-25 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-10-24 |
 
 <!-- datadriven:index:end -->
