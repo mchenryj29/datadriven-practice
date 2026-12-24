@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/deep_cloud_2352), committe
 | [Peak Condition](./practice/sql/peak-condition) | SQL | Easy | 2026-12-01 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-16 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-06 |
-| [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-10-31 |
+| [The Mood at Work](./practice/sql/the-mood-at-work) | SQL | Medium | 2026-10-31 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-10-25 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-24 |
 
